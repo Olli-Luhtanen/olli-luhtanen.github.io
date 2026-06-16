@@ -1,127 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
-    <script src="func.js" defer></script>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" href="main.css" />
-    <meta name="description" content="Showcase of projects by Olli Luhtanen. Games, Applications, and more."/>
-    <title>Olli Luhtanen Portfolio - Projects</title>
+  <script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
+  <script src="/components/site-nav.js"     defer></script>
+  <script src="/components/site-footer.js"  defer></script>
+  <script src="/components/project-card.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <meta name="description" content="Showcase of projects by Olli Luhtanen. Games, applications, and more." />
+  <title>Projects — Olli Luhtanen</title>
 </head>
 <body>
-    <nav class="navbar">
-        <a class="logo" href="/index.html">Olli Luhtanen</a>
 
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+  <site-nav current="projects"></site-nav>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/projects.html">Projects</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-        </ul>
-    </nav>
-    
-    <section id="games">
-        <h1 class="section-header">Game Development</h1>
-        <div class="project-grid">
-            <a href="/games/game1.html" class="project-card">
-                <h3>Character creator</h3>
-                <img src="https://placehold.co/250x250" alt="Game 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/games/" class="project-card">
-                <h3>Game 2</h3>
-                <img src="https://placehold.co/250x250" alt="Game 2 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/games/" class="project-card">
-                <h3>Game 3</h3>
-                <img src="https://placehold.co/250x250" alt="Game 3 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-        </div>
-    </section>
+  <div class="page-header">
+    <h1>Projects</h1>
+    <p>Games, software, and other things I've built.</p>
+  </div>
 
-    <section id="software">
-        <h1 class="section-header">Software Development</h1>
-        <div class="project-grid">
-            <a href="/software/" class="project-card">
-                <h3>Software 1</h3>
-                <img src="https://placehold.co/250x250" alt="Software 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/software/" class="project-card">
-                <h3>Software 2</h3>
-                <img src="https://placehold.co/250x250" alt="Software 2 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/software/" class="project-card">
-                <h3>Software 3</h3>
-                <img src="https://placehold.co/250x250" alt="Software 3 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-        </div>
-    </section>
+  <section class="section" id="games">
+    <p class="section-eyebrow">Games</p>
+    <h2 class="section-title">Game development</h2>
 
-    <section id="other">
-        <h1 class="section-header">Other Projects</h1>
-        <div class="project-grid">
-            <a href="/other/" class="project-card">
-                <h3>Other 1</h3>
-                <img src="https://placehold.co/250x250" alt="Other 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-        </div>
-    </section>
+    <div class="project-grid">
+      <project-card
+        href="/games/"
+        type="Game"
+        title="Character creator"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
 
-    <footer class="footer">
-        <div class="footer-container">
+      <project-card
+        href="/games/"
+        type="Game"
+        title="Game 2"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
 
-            <div class="intro">
-                <a href="index.html" class ="footer-brand">
-                    Olli Luhtanen
-                </a>
-                <p>IT Engineering Student & Game Developer</p>
+      <project-card
+        href="/games/"
+        type="Game"
+        title="Game 3"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
+    </div>
+  </section>
 
-                <div class ="social-icons">
-                    <a href="https://linkedin.com/in/olli-luhtanen" target="_blank">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/Olli-Luhtanen" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                </div>
-            </div>
+  <div class="divider"></div>
 
-            <div class="navigation">
-                <p class="footer-heading">Navigation</p>
-                <ul>
-                    <li><a href="/index.html">Home</a></li>
-                    <li><a href="/projects.html">Projects</a></li>
-                    <li><a href="/contact.html">Contact</a></li>
-                </ul>
-            </div>
+  <section class="section" id="software">
+    <p class="section-eyebrow">Software</p>
+    <h2 class="section-title">Software development</h2>
 
-            <div class="get-in-touch">
-                <p class="footer-heading">Get in touch</p>
-                <a href="https://www.linkedin.com/in/olli-luhtanen/" target="_blank">LinkedIn</a>
-                <a href="https://github.com/Olli-Luhtanen" target="_blank">GitHub</a>
-            </div>
+    <div class="project-grid">
+      <project-card
+        href="/software/"
+        type="Software"
+        title="Software 1"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
 
-        </div>
+      <project-card
+        href="/software/"
+        type="Software"
+        title="Software 2"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
 
-        <div class="copy">
-            <p>
-                &copy; <script>document.write(new Date().getFullYear())</script> 
-                Olli Luhtanen. All rights reserved.
-            </p>
-        </div>
-    </footer>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="section" id="other">
+    <p class="section-eyebrow">Other</p>
+    <h2 class="section-title">Other projects</h2>
+
+    <div class="project-grid">
+      <project-card
+        href="/other/"
+        type="Other"
+        title="Other 1"
+        image="https://placehold.co/480x270"
+        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.">
+      </project-card>
+    </div>
+  </section>
+
+  <site-footer></site-footer>
+
 </body>
 </html>

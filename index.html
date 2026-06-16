@@ -1,120 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
-    <script src="func.js" defer></script>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" href="main.css" />
-    <meta name="description" content="Portfolio of Olli Luhtanen and showcase of projects."/>
-    <title>Olli Luhtanen Portfolio</title>
+  <script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
+  <script src="/components/site-nav.js"     defer></script>
+  <script src="/components/site-footer.js"  defer></script>
+  <script src="/components/project-card.js" defer></script>
+  <script src="/func.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <meta name="description" content="Portfolio of Olli Luhtanen — IT Engineering Student and Game Developer." />
+  <title>Olli Luhtanen</title>
 </head>
 <body>
-    <nav class="navbar">
-        <a class="logo" href="/index.html">Olli Luhtanen</a>
 
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+  <site-nav current="home"></site-nav>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/projects.html">Projects</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-        </ul>
-    </nav>
+  <!-- ─── Hero ─── -->
+  <header class="hero">
+    <div class="hero-text">
+      <p class="hero-eyebrow">IT Engineering Student &amp; Game Developer</p>
+      <h1>Hi, I'm <span>Olli Luhtanen</span></h1>
+      <p class="hero-sub">
+        Based in Finland — studying IT engineering.
+      </p>
+      <div class="hero-btns">
+        <a href="/projects.html" class="btn-primary">See my projects</a>
+        <a href="/blog.html" class="btn-outline">Read the blog</a>
+      </div>
+      <div class="hero-tags">
+        <span class="tag">Game dev</span>
+        <span class="tag">Student</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://placehold.co/280x350" alt="Olli Luhtanen" />
+    </div>
+  </header>
 
-    <header id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1>I'm Olli Luhtanen</h1>
-                <h1 style="color: #3DADFF;">IT Engineering Student and Game Developer</h1>
-                <p>
-                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                    Ut laboris nisi ut minim  veniam, quis laboris nisi ut ex ea  commodo consequat  commodo consequat. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.
-                </p>
-            </div>
-            <div class="hero-image">
-                <img src="https://placehold.co/350x450" alt="">
-            </div>
-        </div>
-    </header>
+  <!-- ─── Featured projects ─── -->
+  <section class="section" id="projects">
+    <p class="section-eyebrow">Work</p>
+    <h2 class="section-title">Featured projects</h2>
+    <p class="section-sub">A selection of things I've built.</p>
 
-    <section id="highlight" class="highlight">
-        <h1 class="section-header">Featured Projects</h1>
-        <div class="project-grid">
-            <a href="/games/game1.html" class="project-card">
-                <h3>Project 1</h3>
-                <img src="https://placehold.co/250x250" alt="Project 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/software/soft1.html" class="project-card">
-                <h3>Project 2</h3>
-                <img src="https://placehold.co/250x250" alt="Project 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-            <a href="/other/iotAlarm.html" class="project-card">
-                <h3>Project 3</h3>
-                <img src="https://placehold.co/250x250" alt="Project 1 Image">
-                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-            </a>
-        </div>
-    </section>
+    <div class="project-grid">
+      <project-card
+        href="/games/game1.html"
+        type="Game"
+        title="Project 1"
+        image="https://placehold.co/480x270"
+        description="Short description of what this is and what makes it interesting.">
+      </project-card>
 
-    <section id="github" class="github">
-        <h2 class="section-header">My Public GitHub Repositories</h2>
-        <div class="github-grid" id="github-grid">
-            <p class="github-loading">Loading repos...</p>
-        </div>
-    </section>
-    
-    <footer class="footer">
-        <div class="footer-container">
+      <project-card
+        href="/software/soft1.html"
+        type="Software"
+        title="Project 2"
+        image="https://placehold.co/480x270"
+        description="Short description of what this is and what makes it interesting.">
+      </project-card>
 
-            <div class="intro">
-                <a href="index.html" class ="footer-brand">
-                    Olli Luhtanen
-                </a>
-                <p>IT Engineering Student & Game Developer</p>
+      <project-card
+        href="/other/other1.html"
+        type="other"
+        title="Other"
+        image="https://placehold.co/480x270"
+        description="Short description of what this is and what makes it interesting.">
+      </project-card>
+    </div>
+  </section>
 
-                <div class ="social-icons">
-                    <a href="https://linkedin.com/in/olli-luhtanen" target="_blank">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/Olli-Luhtanen" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                </div>
-            </div>
+  <div class="divider"></div>
 
+  <!-- ─── Repositories ─── -->
+  <section class="section" id="github">
+    <p class="section-eyebrow">Open source</p>
+    <h2 class="section-title">Project repositories</h2>
+    <p class="section-sub">Public work, loaded live.</p>
+    <div class="github-grid" id="github-grid">
+      <p class="github-loading">Loading repos…</p>
+    </div>
+  </section>
 
+  <div class="divider"></div>
 
-            <div class="navigation">
-                <p class="footer-heading">Navigation</p>
-                <ul>
-                    <li><a href="/index.html">Home</a></li>
-                    <li><a href="/projects.html">Projects</a></li>
-                    <li><a href="/contact.html">Contact</a></li>
-                </ul>
-            </div>
+  <!-- ─── Blog preview ─── -->
+  <section class="section" id="blog">
+    <p class="section-eyebrow">Writing</p>
+    <h2 class="section-title">Resent posts</h2>
+    <p class="section-sub">Project writeups and notes.</p>
+    <div class="blog-grid" id="blog-preview">
+      <p class="github-loading">Loading posts…</p>
+    </div>
+  </section>
 
-            <div class="get-in-touch">
-                <p class="footer-heading">Get in touch</p>
-                <a href="https://linkedin.com/in/olli-luhtanen" target="_blank">LinkedIn</a>
-                <a href="https://github.com/Olli-Luhtanen" target="_blank">GitHub</a>
-            </div>
+  <site-footer></site-footer>
 
-        </div>
-
-        <div class="copy">
-            <p>
-                &copy; <script>document.write(new Date().getFullYear())</script> 
-                Olli Luhtanen. All rights reserved.
-            </p>
-        </div>
-    </footer>
 </body>
 </html>

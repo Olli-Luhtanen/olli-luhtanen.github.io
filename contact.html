@@ -1,97 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
-    <script src="func.js" defer></script>
-    <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" href="favicon.ico" />
-    <link rel="stylesheet" href="main.css" />
-    <meta name="description" content="Contact information and email form"/>
-    <title>Olli Luhtanen Portfolio - Contact</title>
+  <script src="https://kit.fontawesome.com/9f3223db55.js" crossorigin="anonymous" defer></script>
+  <script src="/components/site-nav.js"    defer></script>
+  <script src="/components/site-footer.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="/css/main.css" />
+  <meta name="description" content="Contact information and email form — Olli Luhtanen" />
+  <title>Contact — Olli Luhtanen</title>
 </head>
 <body>
-    <nav class="navbar">
-        <a class="logo" href="/index.html">Olli Luhtanen</a>
 
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+  <site-nav current="contact"></site-nav>
 
-        <ul class="nav-links" id="nav-links">
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/projects.html">Projects</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-        </ul>
-    </nav>
+  <div class="page-header">
+    <h1>Get in touch</h1>
+    <p>Reach out on social media, or send a message</p>
+  </div>
 
-    <section class="contact">
-        <div class="contact-info">
-            <h2>Reach out on my socials</h2>
-            <p>You can reach me on</p>
-            <ul>
-                <li><i class="fa-brands fa-linkedin" style="font-size: 2rem;"></i><a href="https://linkedin.com/in/olli-luhtanen" target="_blank">LinkedIn</a></li>
-                <li><i class="fa-brands fa-github" style="font-size: 2rem;"></i><a href="https://github.com/Olli-Luhtanen" target="_blank">GitHub</a></li>
-            </ul>
-        </div>
-        <div class="contact-form">
-            <h2>Or send me an email</h2>
-            <p>Form disabled until verification is set up</p>
-            <form action="" method="">
-                <input type="text" name="name" placeholder="Your Name" required disabled><br>
-                <input type="email" name="_replyto" placeholder="Your Email" required disabled><br>
-                <textarea name="message" placeholder="Your Message" required style="height: 5rem;" disabled></textarea><br>
-                <button type="submit" disabled>Send</button>
-            </form>
-        </div>
-    </section>
+  <section class="contact">
+    <div class="contact-info">
+      <h2>Reach out on my socials</h2>
+      <p>You can reach me on</p>
+      <ul>
+        <li>
+          <i class="fa-brands fa-linkedin"></i>
+          <a href="https://linkedin.com/in/olli-luhtanen" target="_blank" rel="noopener">LinkedIn</a>
+        </li>
+        <li>
+          <i class="fa-brands fa-github"></i>
+          <a href="https://github.com/Olli-Luhtanen" target="_blank" rel="noopener">GitHub</a>
+        </li>
+      </ul>
+    </div>
 
-    <footer class="footer">
-        <div class="footer-container">
+    <div class="contact-form">
+      <h2>Or send me an email</h2>
+      <p>Form disabled until verification is set up</p>
+      <form action="" method="">
+        <input type="text" name="name" placeholder="Your Name" required disabled>
+        <input type="email" name="_replyto" placeholder="Your Email" required disabled>
+        <textarea name="message" placeholder="Your Message" required style="height: 5rem;" disabled></textarea>
+        <button type="submit" disabled>Send</button>
+      </form>
+    </div>
+  </section>
 
-            <div class="intro">
-                <a href="index.html" class ="footer-brand">
-                    Olli Luhtanen
-                </a>
-                <p>IT Engineering Student & Game Developer</p>
+  <site-footer></site-footer>
 
-                <div class ="social-icons">
-                    <a href="https://linkedin.com/in/olli-luhtanen" target="_blank">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                    <a href="https://github.com/Olli-Luhtanen" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                </div>
-            </div>
-
-
-
-            <div class="navigation">
-                <p class="footer-heading">Navigation</p>
-                <ul>
-                    <li><a href="/index.html">Home</a></li>
-                    <li><a href="/projects.html">Projects</a></li>
-                    <li><a href="/contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="get-in-touch">
-                <p class="footer-heading">Get in touch</p>
-                <a href="https://linkedin.com/in/olli-luhtanen" target="_blank">LinkedIn</a>
-                <a href="https://github.com/Olli-Luhtanen" target="_blank">GitHub</a>
-            </div>
-
-        </div>
-
-        <div class="copy">
-            <p>
-                &copy; <script>document.write(new Date().getFullYear())</script> 
-                Olli Luhtanen. All rights reserved.
-            </p>
-        </div>
-    </footer>
 </body>
 </html>
